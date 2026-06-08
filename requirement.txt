@@ -1,0 +1,21 @@
+aiohttp==3.9.5
+pyTelegramBotAPI==4.18.1
+uvloop==0.19.0
+import asyncio
+import aiohttp
+import json
+import os
+import random
+import string
+import threading
+import time
+from datetime import datetime
+
+import telebot
+from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
+
+try:
+    import uvloop
+    uvloop.install()
+except ImportError:
+    pass
